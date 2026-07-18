@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="kn">
+<head>
+    <meta charset="UTF-8">
+    <title>ಗ್ರಾಮೀಣ ಅಭ್ಯರ್ಥಿ ಪ್ರಮಾಣ ಪತ್ರ</title>
+    <style>
+        @page { size: A4; margin: 15mm; }
+        body { font-family: 'Arial', sans-serif; background-color: #f9f9f9; padding: 0; }
+        .wrapper { width: 210mm; margin: auto; background: white; padding: 15mm; border: 1px solid #333; box-sizing: border-box; }
+        .btn-group { text-align: center; margin-bottom: 20px; }
+        .btn { padding: 10px 20px; cursor: pointer; border: none; color: white; font-weight: bold; border-radius: 5px; background-color: #2e7d32; }
+        
+        /* Centered header text */
+        .header-text { font-size: 11px; margin-bottom: 15px; line-height: 1.6; text-align: center; }
+        .title { text-align: center; font-weight: bold; text-decoration: underline; font-size: 18px; margin: 20px 0; }
+        
+        p { font-size: 14px; line-height: 2.2; margin: 5px 0; }
+        .form-input { border: none; border-bottom: 1px dotted #000; color: #000; font-weight: bold; font-size: 14px; width: 120px; text-align: center; }
+        .form-input::placeholder { color: blue; opacity: 1; }
+        
+        /* Expanded inputs for better typing space */
+        .school-input { width: 350px; }
+        .name-input { width: 250px; }
+        
+        .footer-section { margin-top: 30px; display: flex; justify-content: space-between; }
+        .sig-box { text-align: center; width: 40%; }
+        .sig-line { border-bottom: 1px dotted #000; height: 30px; }
+        
+        .creator-info { text-align: center; font-size: 11px; margin-top: 20px; color: #888; }
+        
+        @media print { .btn-group { display: none; } .wrapper { border: none; padding: 0; } .creator-info { display: none; } }
+    </style>
+</head>
+<body>
+
+<div class="btn-group"><button class="btn" onclick="window.print()">ಪ್ರಿಂಟ್ ಮಾಡಿ</button></div>
+
+<div class="wrapper">
+    <!-- Centered header -->
+    <div class="header-text">
+        ಸರ್ಕಾರದ ಆದೇಶ ಸಂಖ್ಯೆ : ಸಿಆಸುಇ (ಡಿ.ಪಿ.ಎ.ಆರ್.) 96 ಸನೆನಿ (ಎಸ್.ಆರ್.ಆರ್.), 2005, ಬೆಂಗಳೂರು ದಿನಾಂಕ : 10-08-2005<br>
+        ಸರ್ಕಾರದ ಆದೇಶ ಸಂಖ್ಯೆ : ಸಿಆಸುಇ (ಡಿ.ಪಿ.ಎ.ಆರ್.) 97 ಸನೆನಿ (ಎಸ್.ಆರ್.ಆರ್.), 2002, ಬೆಂಗಳೂರು ದಿನಾಂಕ : 22-11-2002<br>
+        ಸರ್ಕಾರದ ಆದೇಶ ಸಂಖ್ಯೆ : ಸಿಆಸುಇ (ಡಿ.ಪಿ.ಎ.ಆರ್.) 06 ಸನೆನಿ (ಎಸ್.ಆರ್.ಆರ್.), 2001, ಬೆಂಗಳೂರು ದಿನಾಂಕ : 13-02-2001<br>
+        ಸರ್ಕಾರದ ಆದೇಶ ಸಂಖ್ಯೆ : ಸಿಆಸುಇ (ಡಿ.ಪಿ.ಎ.ಆರ್.) 08 ಸನೆನಿ (ಎಸ್.ಆರ್.ಆರ್.), 2001, ಬೆಂಗಳೂರು ದಿನಾಂಕ : 13-02-2001<br>
+        ಸರ್ಕಾರದ ಆದೇಶ ಸಂಖ್ಯೆ : ಸಿಆಸುಇ (ಡಿ.ಪಿ.ಎ.ಆರ್.) 53 ಸನೆನಿ (ಎಸ್.ಆರ್.ಆರ್.), 2007, ಬೆಂಗಳೂರು ದಿನಾಂಕ : 04-01-2008
+    </div>
+
+    <div class="title">ನಮೂನೆ-2 : ಗ್ರಾಮೀಣ ಅಭ್ಯರ್ಥಿ ಪ್ರಮಾಣ ಪತ್ರ</div>
+
+    <p>ಶ್ರೀ/ಶ್ರೀಮತಿ <input type="text" class="form-input name-input" placeholder=" ಪೋಷಕರ ಹೆಸರು"> ರವರ ಮಗ/ಮಗಳು/ಪತಿ/ಪತ್ನಿ/ಶ್ರೀಮತಿ/ಕುಮಾರಿ <input type="text" class="form-input name-input" placeholder="ವಿದ್ಯಾರ್ಥಿಯ ಹೆಸರು">, <input type="text" class="form-input" placeholder="ಜಿಲ್ಲೆ"> ಜಿಲ್ಲೆ, <input type="text" class="form-input" placeholder="ತಾಲ್ಲೂಕು"> ತಾಲ್ಲೂಕು, <input type="text" class="form-input" placeholder="ಗ್ರಾಮ"> ಗ್ರಾಮದಲ್ಲಿ ವಾಸವಾಗಿರುವ ಇವರು <input type="text" class="form-input" placeholder="ತರಗತಿ"> ನೇ ತರಗತಿಯಿಂದ <input type="text" class="form-input" placeholder="ತರಗತಿ"> ನೇ ತರಗತಿಯವರೆಗೆ, <input type="text" class="form-input" placeholder="ವರ್ಷ"> ಶೈಕ್ಷಣಿಕ ವರ್ಷದಿಂದ <input type="text" class="form-input" placeholder="ವರ್ಷ"> ಶೈಕ್ಷಣಿಕ ವರ್ಷದವರೆಗೆ <input type="text" class="form-input" placeholder="ಜಿಲ್ಲೆ"> ಜಿಲ್ಲೆ, <input type="text" class="form-input" placeholder="ತಾಲ್ಲೂಕು"> ತಾಲ್ಲೂಕು, <input type="text" class="form-input school-input" placeholder="ಶಾಲೆ ಹೆಸರು"> ಶಾಲೆಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡಿ ನೇ ವರ್ಷ ನಡೆದ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣರಾಗಿರುತ್ತಾರೆ.</p>
+    
+    <p>ಈ ಶಾಲೆಯು ಕರ್ನಾಟಕದ ಪೌರ ನಿಗಮಗಳು ಅಧಿನಿಯಮ 1976 ಅಥವಾ ಕರ್ನಾಟಕ ಪೌರಸಭೆಗಳ ಅಧಿನಿಯಮ, 1964ರ ಅಡಿಯಲ್ಲಿ ನಿರ್ಧಿಷ್ಟ ಪಡಿಸಿದ ಒಂದು ದೊಡ್ಡ ನಗರ ಪ್ರದೇಶ, ಸಣ್ಣ ಪ್ರದೇಶ ಅಥವಾ ಪರಿವರ್ತನೆ ಹಂತದಲ್ಲಿರುವ ಪ್ರದೇಶಗಳ ಹೊರತಾದ ಪ್ರದೇಶದಲ್ಲಿತ್ತು.</p>
+    
+    <p>ದಾಖಲಾತಿ ಸಂಖ್ಯೆ : <input type="text" class="form-input"> ದಾಖಲಾತಿ ದಿನಾಂಕ : <input type="text" class="form-input"> ಶಾಲೆ ಬಿಟ್ಟ ದಿನಾಂಕ : <input type="text" class="form-input"> ಹುಟ್ಟಿದ ದಿನಾಂಕ : <input type="text" class="form-input"></p>
+
+    <div class="footer-section">
+        <div class="sig-box">
+            <p>ಮುಖ್ಯೋಪಾಧ್ಯಾಯರ ಸಹಿ<br>ಮತ್ತು ಸಂಸ್ಥೆಯ ಮೊಹರು</p>
+            <div class="sig-line"></div>
+        </div>
+        <div class="sig-box">
+            <p>ಮೇಲು ರುಜು/ಸಹಿ<br>ಕ್ಷೇತ್ರ ಶಿಕ್ಷಣಾಧಿಕಾರಿಗಳು<br>ಮೊಹರು ಸಹಿತ</p>
+            <div class="sig-line"></div>
+        </div>
+    </div>
+    
+    <p>ದಿನಾಂಕ : <input type="text" class="form-input" value="18-07-2026"> ಸ್ಥಳ : <input type="text" class="form-input"></p>
+    <p>ಈ ಪ್ರಮಾಣ ಪತ್ರವನ್ನು ಶಾಲೆಯ ದಾಖಲೆಗಳ ಪ್ರಕಾರ ನೀಡಲಾಗಿದೆ.</p>
+
+    <div class="creator-info"> ರಚನೆ : ಮನೋಹರ್ ಆರ್ ಕೆಜಿಫ್ ಗಮನಿಸಿ ನೀಲಿ ಬಣ್ಣ ಮತ್ತು ಡಾಟ್ ಇಡುವ ಕಡೆ ನಿಮ್ಮ ಮಾಹಿತಿ ಟೈಪ್ ಮಾಡಲು ಅವಕಾಶವಿದೆ.ನನ್ನ ಹೆಸರು ಮತ್ತು ಈ ಮಾಹಿತಿ ಪ್ರಿಂಟ್ ಮಾಡುವಾಗ ಬರುವುದಿಲ್ಲ ಕೇವಲ ನಿಮ್ಮ ಮಾಹಿತಿ ಭರ್ತಿ ಮಾಡಿದ ನಮೂನೆ ಅಷ್ಟೇ ಪ್ರಿಂಟ್ ಬರುತ್ತದೆ </div>
+</div>
+
+</body>
+</html>
